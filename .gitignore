@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Data (Opcional: ignore se os datasets forem muito pesados)
+# data/raw/*.csv
+# data/processed/*.csv
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
